@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+work/
+*.pyc
+data/*.amb
+data/*.ann
+data/*.bwt
+data/*.pac
+data/*.sa

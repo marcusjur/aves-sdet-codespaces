@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+# Resolve symlinks so this wrapper works both in the repository and in PATH.
+if [ "$(uname -s)" != Linux ] || [ "$(uname -m)" != x86_64 ]; then
+    echo 'Bundled BWA requires Linux x86_64. Use Codespaces or rebuild from vendor sources.' >&2
+    exit 126
+fi
+wrapper=$(readlink -f "$0")
+bindir=$(dirname "$wrapper")
+exec "$bindir/bwa-linux-x86_64" "$@"

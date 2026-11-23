@@ -1,0 +1,32 @@
+{
+  "validated_at": "2026-11-23",
+  "platform": "Linux x86_64 (isolated temporary directory on onco-admin)",
+  "bwa_version": "0.7.18-r1243-dirty",
+  "bwa_linkage": "static ELF, GNU/Linux 3.2.0 ABI",
+  "checks": [
+    "extracted function source hashes match onco-admin",
+    "fixture regeneration is byte-identical",
+    "Python syntax and devcontainer JSON parse",
+    "shell syntax",
+    "all bundled SHA256 checksums",
+    "real bwa index",
+    "real bwa mem through unchanged run_child",
+    "eight primary exact 100M alignments match expected positions and orientations",
+    "redirected run_child stdout is empty"
+  ],
+  "smoke_duration_seconds": 0.58,
+  "tested_python": "3.9.16",
+  "initial_test_dependencies": {
+    "pytest": "8.3.4",
+    "pysam": "0.19.1"
+  },
+  "container_build_tested": false,
+  "container_build_limitation": "Local Docker daemon is not running; Python 3.12 devcontainer was not launched.",
+  "pinned_dependency_test": {
+    "pytest": "8.3.5",
+    "pysam": "0.23.3",
+    "result": "PASS",
+    "smoke_duration_seconds": 0.52,
+    "installation": "isolated temporary target, removed after check"
+  }
+}

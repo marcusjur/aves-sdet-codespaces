@@ -1,0 +1,40 @@
+{
+  "reference": "synthetic_4kb",
+  "reference_length": 4000,
+  "read_length": 100,
+  "fragment_length": 300,
+  "pairs": [
+    {
+      "name": "pair01",
+      "r1_start_1based": 201,
+      "r2_start_1based": 401,
+      "r1_reverse": false,
+      "r2_reverse": true,
+      "cigar": "100M"
+    },
+    {
+      "name": "pair02",
+      "r1_start_1based": 1001,
+      "r2_start_1based": 1201,
+      "r1_reverse": false,
+      "r2_reverse": true,
+      "cigar": "100M"
+    },
+    {
+      "name": "pair03",
+      "r1_start_1based": 2001,
+      "r2_start_1based": 2201,
+      "r1_reverse": false,
+      "r2_reverse": true,
+      "cigar": "100M"
+    },
+    {
+      "name": "pair04",
+      "r1_start_1based": 3001,
+      "r2_start_1based": 3201,
+      "r1_reverse": false,
+      "r2_reverse": true,
+      "cigar": "100M"
+    }
+  ]
+}
