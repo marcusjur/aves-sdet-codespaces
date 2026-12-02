@@ -29,11 +29,11 @@ def main():
         subprocess.run([str(bwa), "index", str(reference)], check=True,
                        capture_output=True, timeout=15)
         sam = work / "aligned.sam"
-        # Bound the complete alignment check in a separate Python process.
+        # A separate Python process bounds the unchanged run_child implementation.
         cmd = shlex.join([str(bwa), "mem", "-t", "1", str(reference),
                           str(ROOT / "data/R1.fastq"), str(ROOT / "data/R2.fastq")])
         cmd += " > " + shlex.quote(str(sam))
-        child_code = ("import AODDB,sys; result=AODDB.run_child(sys.argv[1]); "
+        child_code = ("import AODDB,sys; result=AODDB.run_child(sys.argv[1],verbose=False); "
                       "assert result == '', repr(result)")
         subprocess.run([sys.executable, "-c", child_code, cmd], cwd=ROOT,
                        check=True, timeout=15)
