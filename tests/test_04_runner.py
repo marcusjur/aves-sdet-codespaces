@@ -21,4 +21,4 @@ def test_success(process_result):
 
 @pytest.mark.skip(reason="Упражнение 4: удалите этот декоратор и настройте ошибку")
 def test_failure(process_result):
-    pytest.fail("Задайте returncode и stderr, затем проверьте исключение и его текст")
+    pytest.fail("")
